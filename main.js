@@ -8,7 +8,6 @@ fetch('./knife-products.json')
     .then(mass => {
         mass.slice(7, 11).forEach(element => {
             cardMult.innerHTML += `
-            <div class="cards-sections">
             <div id="knifes-cards" class = "card-multitools">
               <img src="${element.image}">
               <p class="brand-multitools">${element.name}</p>
@@ -33,13 +32,11 @@ fetch('./knife-products.json')
                 До кошика
                 <i class="bi bi-cart3"></i>
               </button>
-            </div>
             </div>`
         });
 
         mass.slice(11, 15).forEach(element => {
             cardClassics.innerHTML += `
-            <div class="cards-sections">
                 <div id="knifes-cards" class = "card-classics">
               <img src="${element.image}">
               <p class="brand-classics">${element.name}</p>
@@ -65,13 +62,11 @@ fetch('./knife-products.json')
                 <i class="bi bi-cart3"></i>
               </button>
             </div>
-            </div>
             `;
         });
         
         mass.slice(19, 23).forEach(element => {
             cardForAHike.innerHTML += `
-            <div class="cards-sections">
                 <div id="knifes-cards" class = "card-for-a-hike">
               <img src="${element.image}">
               <p class="brand-for-a-hike">${element.name}</p>
@@ -96,14 +91,12 @@ fetch('./knife-products.json')
                 До кошика
                 <i class="bi bi-cart3"></i>
               </button>
-            </div>
             </div>`;
         });
 
         mass.slice(26, 30).forEach(element => {
             cardPromotions.innerHTML += `
-            <div class="cards-sections">
-                <div id="knifes-cards" class = "card-promotions">
+            <div id="knifes-cards" class = "card-promotions">
               <img src="${element.image}">
               <p class="brand-promotions">${element.name}</p>
               <div class="first-part">
@@ -127,7 +120,6 @@ fetch('./knife-products.json')
                 До кошика
                 <i class="bi bi-cart3"></i>
               </button>
-            </div>
             </div>`;
         });
     })
